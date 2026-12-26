@@ -397,9 +397,9 @@ async function aktualisieren() {
         tr2('Küche Soll (gestrichelt)', 'kuS', 'y', R2.ku, 1.5, 'dash', 'hv'),
         tr2('Büro Ist (Fühler im TRV)', 'buI', 'y', R2.bu, 2.2),
         tr2('Büro Soll (gestrichelt)', 'buS', 'y', R2.bu, 1.5, 'dash', 'hv'),
-        tr2('Ventil Wohnzimmer %', 'wzV', 'y2', R2.wz, 1.8, '', 'hv'),
-        tr2('Ventil Küche %', 'kuV', 'y2', R2.ku, 1.8, 'dot', 'hv'),
-        tr2('Ventil Büro %', 'buV', 'y2', R2.bu, 1.8, 'dashdot', 'hv'),
+        tr2('Ventil Wohnzimmer % (gestrichelt)', 'wzV', 'y2', R2.wz, 1.8, 'dash', 'hv'),
+        tr2('Ventil Küche % (gestrichelt)', 'kuV', 'y2', R2.ku, 1.8, 'dash', 'hv'),
+        tr2('Ventil Büro % (gestrichelt)', 'buV', 'y2', R2.bu, 1.8, 'dash', 'hv'),
         kasten('Öl EIN', C.oel), kasten('Brenner (Flamme)', C.brenner), kasten('Abtauen', C.abtau),
       ];
       const rt = RD.flatMap(r => [r.wzI, r.wzS, r.kuI, r.kuS, r.buI, r.buS]).filter(v => Number.isFinite(v) && v > 5 && v < 35);
